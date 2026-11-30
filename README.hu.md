@@ -6,7 +6,7 @@ Egy személy tájékoztató jellegű tudományos profilja, helyben számolva: bi
 
 **[Alkalmazás megnyitása →](https://antropos.chiuta.ro/)**
 
-_Verzió: 1.2.3 · Utolsó frissítés: 2026-11-20_
+_Verzió: 1.2.4 · Utolsó frissítés: 2026-11-30_
 
 | 1 | 2 | 3 |
 |---|---|---|
