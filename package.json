@@ -2,7 +2,7 @@
   "name": "antropos",
   "version": "1.0.0",
   "description": "ANTROPOS \u2014 orientative scientific profile (PhenoAge, voice, handwriting, clock, TIPI, reaction), local and offline.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "private": true,
   "scripts": {
     "test": "node tests/app.test.mjs && node tests/antroposx.test.mjs"
