@@ -6,7 +6,7 @@ Perfil científico orientativo de una persona, calculado en local: edad biológi
 
 **[Abrir la aplicación →](https://antropos.chiuta.ro/)**
 
-_Versión: 1.2.4 · Última actualización: 2026-11-30_
+_Versión: 1.2.5 · Última actualización: 2026-12-13_
 
 | 1 | 2 | 3 |
 |---|---|---|

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.5 — 2026-12-13
+
+Audit adversarial din 13 decembrie 2026.
+
+- Securitate: un fișier de raport importat (sau o stare locală alterată) nu mai poate injecta marcaj HTML în filele Voce, Scris, Desene și în Raport. Celulele tabelelor sunt escapate, iar importul păstrează doar cheile cunoscute, cu tipul așteptat (fișiere peste 5 MB sau care nu conțin un obiect JSON sunt refuzate).
+- SEO: `<link rel="canonical">`, Open Graph și Twitter Card completate (adresă, imagine, limbă), JSON-LD cu autor, licență și limbile interfeței, `<meta name="referrer">` unde lipsea, `robots.txt` și `sitemap.xml`. Blocul stă imediat după `<meta charset>`.
+
 ## 1.2.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.

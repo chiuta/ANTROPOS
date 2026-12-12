@@ -6,7 +6,7 @@ Orientative scientific profile of a person, computed locally: biological age (Ph
 
 **[Open the app →](https://antropos.chiuta.ro/)**
 
-_Version: 1.2.4 · Last updated: 2026-11-30_
+_Version: 1.2.5 · Last updated: 2026-12-13_
 
 | 1 | 2 | 3 |
 |---|---|---|

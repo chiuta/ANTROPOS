@@ -6,7 +6,7 @@ Profilo scientifico orientativo di una persona, calcolato in locale: età biolog
 
 **[Apri l’app →](https://antropos.chiuta.ro/)**
 
-_Versione: 1.2.4 · Ultimo aggiornamento: 2026-11-30_
+_Versione: 1.2.5 · Ultimo aggiornamento: 2026-12-13_
 
 | 1 | 2 | 3 |
 |---|---|---|
