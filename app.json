@@ -15,8 +15,8 @@
     "antropos.lang",
     "antropos_v1"
   ],
-  "sizeBytes": 563796,
-  "sha256": "742821e1c0bac78ae2dc8f8ee2752159d5cc297697e047be56be2cb00e2844b2",
+  "sizeBytes": 564655,
+  "sha256": "d904cb6a57f981cd7163e819d8891ccda08fbf594f7d6dc49ee32836e70344a5",
   "csp": {
     "present": true,
     "directives": {
