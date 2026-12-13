@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-Profil scientifique indicatif d’une personne, calculé localement : âge biologique (PhenoAge), voix, écriture, test de l’horloge, personnalité (TIPI) et temps de réaction.
+Profil indicatif et éducatif d’une personne, calculé localement : âge biologique (PhenoAge), voix, écriture, test de l’horloge, personnalité (TIPI) et temps de réaction.
 
 **[Ouvrir l’application →](https://antropos.chiuta.ro/)**
 

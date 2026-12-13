@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-Orientierendes wissenschaftliches Profil einer Person, lokal berechnet: biologisches Alter (PhenoAge), Stimme, Handschrift, Uhrentest, Persönlichkeit (TIPI) und Reaktionszeit.
+Orientierendes, bildungsbezogenes Profil einer Person, lokal berechnet: biologisches Alter (PhenoAge), Stimme, Handschrift, Uhrentest, Persönlichkeit (TIPI) und Reaktionszeit.
 
 **[App öffnen →](https://antropos.chiuta.ro/)**
 

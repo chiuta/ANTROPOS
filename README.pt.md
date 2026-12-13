@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-Perfil científico orientativo de uma pessoa, calculado localmente: idade biológica (PhenoAge), voz, escrita, teste do relógio, personalidade (TIPI) e tempo de reação.
+Perfil orientativo e educativo de uma pessoa, calculado localmente: idade biológica (PhenoAge), voz, escrita, teste do relógio, personalidade (TIPI) e tempo de reação.
 
 **[Abrir a aplicação →](https://antropos.chiuta.ro/)**
 

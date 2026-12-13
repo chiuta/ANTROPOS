@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "slug": "antropos",
-  "name": "ANTROPOS — profil științific al persoanei",
+  "name": "ANTROPOS — profil orientativ al persoanei",
   "version": "1.2.5",
   "updated": "2026-12-13",
-  "description": "ANTROPOS — profil științific orientativ: vârstă biologică PhenoAge, voce, scris, ceas, TIPI, reacție. Local, offline, fără urmărire; nu este diagnostic.",
+  "description": "ANTROPOS — profil orientativ și educațional: vârstă biologică PhenoAge, voce, scris, ceas, TIPI, reacție. Local, offline, fără urmărire; nu este diagnostic.",
   "egress": [],
   "permissions": [
     "getUserMedia",
@@ -15,8 +15,8 @@
     "antropos.lang",
     "antropos_v1"
   ],
-  "sizeBytes": 566409,
-  "sha256": "f761aa150b26f3edeca3c8042177ba22c29f5686cee5f94ad4bf08dbeccc5b45",
+  "sizeBytes": 566417,
+  "sha256": "87467b2790a895f0238fede09768081e1ca8d26b86cd5db1717662ae2bd6c8aa",
   "csp": {
     "present": true,
     "directives": {

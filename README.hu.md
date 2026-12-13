@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-Egy személy tájékoztató jellegű tudományos profilja, helyben számolva: biológiai életkor (PhenoAge), hang, kézírás, órarajz-teszt, személyiség (TIPI) és reakcióidő.
+Egy személy tájékoztató és oktatási célú profilja, helyben számolva: biológiai életkor (PhenoAge), hang, kézírás, órarajz-teszt, személyiség (TIPI) és reakcióidő.
 
 **[Alkalmazás megnyitása →](https://antropos.chiuta.ro/)**
 

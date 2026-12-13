@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-Profil științific orientativ al unei persoane, calculat local: vârstă biologică (PhenoAge), voce, scris, desenul ceasului, personalitate (TIPI) și timp de reacție.
+Profil orientativ și educațional al unei persoane, calculat local: vârstă biologică (PhenoAge), voce, scris, desenul ceasului, personalitate (TIPI) și timp de reacție.
 
 **[Deschide aplicația →](https://antropos.chiuta.ro/)**
 

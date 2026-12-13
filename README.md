@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-Orientative scientific profile of a person, computed locally: biological age (PhenoAge), voice, handwriting, clock drawing, personality (TIPI) and reaction time.
+Orientative, educational profile of a person, computed locally: biological age (PhenoAge), voice, handwriting, clock drawing, personality (TIPI) and reaction time.
 
 **[Open the app →](https://antropos.chiuta.ro/)**
 
