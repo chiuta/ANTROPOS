@@ -15,8 +15,8 @@
     "antropos.lang",
     "antropos_v1"
   ],
-  "sizeBytes": 566417,
-  "sha256": "87467b2790a895f0238fede09768081e1ca8d26b86cd5db1717662ae2bd6c8aa",
+  "sizeBytes": 596008,
+  "sha256": "1e3f6a6aedac37c1f82169f126d27e4829af28d2ac70d5c2b022de0798f0d200",
   "csp": {
     "present": true,
     "directives": {
@@ -58,11 +58,12 @@
       "a11y",
       "share",
       "ux",
-      "label"
+      "label",
+      "quality"
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -71,8 +72,20 @@
       "a11y",
       "share",
       "ux",
-      "label"
+      "label",
+      "quality"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 81,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
