@@ -2,12 +2,13 @@
   "schema": 1,
   "slug": "antropos",
   "name": "ANTROPOS — profil orientativ al persoanei",
-  "version": "1.2.5",
-  "updated": "2026-12-13",
+  "version": "1.3.0",
+  "updated": "2026-12-26",
   "description": "ANTROPOS — profil orientativ și educațional: vârstă biologică PhenoAge, voce, scris, ceas, TIPI, reacție. Local, offline, fără urmărire; nu este diagnostic.",
   "egress": [],
   "permissions": [
     "getUserMedia",
+    "serviceWorker",
     "localStorage",
     "WebGL"
   ],
@@ -15,20 +16,22 @@
     "antropos.lang",
     "antropos_v1"
   ],
-  "sizeBytes": 598944,
-  "sha256": "07e5a215f277e0bb4e3cf74097dd155255f20b4e2c39cc46f24fc60d0f530bc4",
+  "sizeBytes": 603689,
+  "sha256": "d7ed003b701352e81f1b1a6770f46f1c9a24ddf960bf00fe6add4195f0876aab",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
       "style-src": "'unsafe-inline'",
-      "script-src": "sha256×6",
-      "img-src": "data:",
+      "script-src": "sha256×8",
+      "img-src": "'self' data:",
       "media-src": "blob: data:",
       "connect-src": "'none'",
       "base-uri": "'none'",
       "form-action": "'none'",
-      "upgrade-insecure-requests": "''"
+      "upgrade-insecure-requests": "''",
+      "manifest-src": "'self'",
+      "worker-src": "'self'"
     },
     "scriptInline": "hash",
     "connect": "'none'"
@@ -47,8 +50,8 @@
       "de"
     ],
     "pwa": {
-      "manifest": false,
-      "serviceWorker": false
+      "manifest": true,
+      "serviceWorker": true
     },
     "modules": [
       "core",

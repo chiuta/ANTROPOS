@@ -6,7 +6,7 @@ Orientierendes, bildungsbezogenes Profil einer Person, lokal berechnet: biologis
 
 **[App öffnen →](https://antropos.chiuta.ro/)**
 
-_Version: 1.2.5 · Letzte Aktualisierung: 2026-12-13_
+_Version: 1.3.0 · Letzte Aktualisierung: 2026-12-26_
 
 | 1 | 2 | 3 |
 |---|---|---|

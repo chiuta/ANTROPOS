@@ -6,7 +6,7 @@ Orientative, educational profile of a person, computed locally: biological age (
 
 **[Open the app →](https://antropos.chiuta.ro/)**
 
-_Version: 1.2.5 · Last updated: 2026-12-13_
+_Version: 1.3.0 · Last updated: 2026-12-26_
 
 | 1 | 2 | 3 |
 |---|---|---|

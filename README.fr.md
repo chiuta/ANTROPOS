@@ -6,7 +6,7 @@ Profil indicatif et éducatif d’une personne, calculé localement : âge biolo
 
 **[Ouvrir l’application →](https://antropos.chiuta.ro/)**
 
-_Version: 1.2.5 · Dernière mise à jour: 2026-12-13_
+_Version: 1.3.0 · Dernière mise à jour: 2026-12-26_
 
 | 1 | 2 | 3 |
 |---|---|---|

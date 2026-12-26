@@ -6,7 +6,7 @@ Profil orientativ și educațional al unei persoane, calculat local: vârstă bi
 
 **[Deschide aplicația →](https://antropos.chiuta.ro/)**
 
-_Versiune: 1.2.5 · Ultima actualizare: 2026-12-13_
+_Versiune: 1.3.0 · Ultima actualizare: 2026-12-26_
 
 | 1 | 2 | 3 |
 |---|---|---|
