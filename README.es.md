@@ -6,7 +6,7 @@ Perfil orientativo y educativo de una persona, calculado en local: edad biológi
 
 **[Abrir la aplicación →](https://antropos.chiuta.ro/)**
 
-_Versión: 1.3.0 · Última actualización: 2026-12-26_
+_Versión: 1.3.1 · Última actualización: 2026-12-27_
 
 | 1 | 2 | 3 |
 |---|---|---|

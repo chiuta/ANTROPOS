@@ -1,6 +1,6 @@
 /* fff-pwa v1 · generat de fff-kit/pwa/pwa.mjs · fără cereri externe, fără importScripts */
 'use strict';
-var SLUG = "antropos", VERSION = "1.3.0";
+var SLUG = "antropos", VERSION = "1.3.1";
 var PREFIX = 'fff-' + SLUG + '-', CACHE = PREFIX + VERSION + '.u6ce53783';   // versiunea nu conține '-', deci sufixul de după ultimul '-' e versiunea
 /*fff-upd*/self.addEventListener('message',function(e){if(e.data&&(e.data==='SKIP_WAITING'||e.data.type==='SKIP_WAITING'))self.skipWaiting();});
 self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method==='GET'&&u.origin===self.location.origin&&u.pathname.endsWith('/version.json')){e.stopImmediatePropagation();e.respondWith(fetch(e.request,{cache:'no-store'}));}});
